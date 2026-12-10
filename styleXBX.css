@@ -8,7 +8,7 @@ body {
 
 .controller.xbox {
     /* Make sure this file matches your actual image name (basemod.gif or xbxsim.png) */
-    background: url(basemod.gif); 
+    background: url(Basemod.gif); 
     height: 630px;
     width: 750px;
     position: relative;
@@ -16,7 +16,7 @@ body {
 }
 
 .xbox.white {
-    background: url(basemod.gif);
+    background: url(Basemod.gif);
 }
 
 .xbox.disconnected {
